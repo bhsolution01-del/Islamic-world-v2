@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import 'quran_page_key.dart';
 
 import 'quran_riwayah.dart';
 import 'quran_ayah_reference.dart';

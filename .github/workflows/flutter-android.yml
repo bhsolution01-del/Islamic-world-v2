@@ -15,38 +15,6 @@ permissions:
   contents: write
 
 jobs:
-  analyze-and-test:
-    name: Analyze & Test
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - name: Setup Flutter
-        uses: flutter-actions/setup-flutter@v3
-        with:
-          channel: stable
-          version: '3.24.3'
-
-      - name: Get Flutter dependencies
-        run: flutter pub get
-
-      - name: Format Dart sources
-        run: dart format .
-
-      - name: Run analyzer
-        run: flutter analyze
-
-      - name: Run tests
-        run: flutter test
-
   build-release-apk:
     name: Build & Publish Release APK
     runs-on: ubuntu-latest

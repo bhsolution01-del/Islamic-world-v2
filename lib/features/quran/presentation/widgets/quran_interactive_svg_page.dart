@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import '../../data/models/quran_page_json_model.dart';
 
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_radius.dart';
@@ -80,7 +81,7 @@ class _QuranInteractiveSvgPageState extends State<QuranInteractiveSvgPage> {
               : null);
 
       if (repository == null) {
-        throw const UnsupportedQuranSourceException(
+        throw UnsupportedQuranSourceException(
           'QuranInteractiveSvgPage has no QuranRepository',
         );
       }

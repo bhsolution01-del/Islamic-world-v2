@@ -1,5 +1,10 @@
 import 'package:flutter/material.dart';
 import '../../../../core/constants/app_palette.dart';
+import '../../../../core/constants/app_radius.dart';
+import '../../../../core/services/service_locator.dart';
+import '../../domain/models/quran_riwayah.dart';
+import '../../domain/models/quran_page_key.dart';
+import '../../domain/quran_errors.dart';
 
 import '../../../../core/constants/app_spacing.dart';
 import '../../../../core/constants/app_sizes.dart';

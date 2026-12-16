@@ -119,7 +119,7 @@ class _QuranSvgPageState extends State<QuranSvgPage> {
     if (repository == null) {
       _settle(
         generation,
-        error: const UnsupportedQuranSourceException(
+        error: UnsupportedQuranSourceException(
           'QuranSvgPage has no QuranRepository and none is registered',
         ),
       );
