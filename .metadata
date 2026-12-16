@@ -1,0 +1,24 @@
+# This file tracks properties of this Flutter project.
+# Used by tooling to determine the version of Flutter used to create it.
+#
+# Part 0 was authored without a local Flutter SDK available, so the revision is
+# recorded as "unknown". Running `flutter create .` once Flutter is installed
+# will refresh these values automatically.
+version:
+  revision: "unknown"
+  channel: "stable"
+
+project_type: app
+
+# Tracks metadata for the flutter migrate command.
+migration:
+  platforms:
+    - platform: root
+      create_revision: unknown
+      base_revision: unknown
+    - platform: android
+      create_revision: unknown
+      base_revision: unknown
+    - platform: ios
+      create_revision: unknown
+      base_revision: unknown

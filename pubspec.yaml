@@ -1,0 +1,49 @@
+name: islamic_world
+description: "Islamic World - a premium, offline-first Islamic companion application (Quran, prayer, qibla, tasbih) built with Flutter for Android and iOS."
+publish_to: "none"
+
+# Version of the application (Part 1 - complete app shell).
+version: 0.2.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # SDK-provided Material/Cupertino localisation delegates. No download beyond
+  # the Flutter SDK itself; required so `MaterialApp` can localise its built-in
+  # widgets and so additional locales are a drop-in later.
+  flutter_localizations:
+    sdk: flutter
+
+  # Local, on-device persistence for app-shell preferences (theme mode and
+  # first-run state). Flutter/Dart do not provide a persistent key/value store,
+  # so this first-party Flutter team package is the standard, offline-only way to
+  # meet the "preference persists after restart" requirement. No network access.
+  shared_preferences: ^2.3.0
+
+  # SVG renderer. Flutter has no built-in SVG support, and this is the one
+  # dependency Part 2B genuinely requires: native Flutter rendering (no WebView,
+  # HTML, JS or network) with correct handling of the KFQC pages' viewBox
+  # (including negative origins), composed matrix transforms with a flipped Y
+  # axis, fill-opacity, and internal picture caching.
+  flutter_svg: ^2.0.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Canonical lint set maintained by the Flutter team.
+  flutter_lints: ^4.0.0
+
+flutter:
+  # Material icon font (used across the design system).
+  uses-material-design: true
+
+  # NOTE:
+  # No assets or fonts are bundled yet, so nothing is declared here. The Quran
+  # dataset already exists on disk at ./quran and must NOT be copied into the
+  # project assets. Wiring the local Quran dataset into the app is a dedicated
+  # later phase.

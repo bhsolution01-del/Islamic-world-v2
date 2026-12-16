@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fallback launcher icon for devices below API 26. Vector-based, so the
+     project builds without binary image assets during the foundation phase.
+     Production PNG icons will be generated in a later phase. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M0,0 h108 v108 h-108 z"
+        android:fillColor="#1A3A2E" />
+    <path
+        android:pathData="M38,80 L38,52 Q38,32 54,32 Q70,32 70,52 L70,80"
+        android:strokeColor="#D4A574"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

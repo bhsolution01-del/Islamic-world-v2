@@ -1,0 +1,28 @@
+# Islamic World - static analysis configuration.
+#
+# Inherits the canonical Flutter lint set and adds a small number of
+# production-oriented rules that match the standards used across this project.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+  language:
+    strict-casts: true
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_print: true
+    prefer_single_quotes: true
+    prefer_const_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_const_declarations: true
+    prefer_final_locals: true
+    prefer_final_in_for_each: true
+    require_trailing_commas: true
+    sort_child_properties_last: true
+    unnecessary_lambdas: true
+    use_super_parameters: true
