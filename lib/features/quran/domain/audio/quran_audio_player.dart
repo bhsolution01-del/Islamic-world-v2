@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 
-import 'quran_riwayah.dart';
-import 'quran_ayah_reference.dart';
+import '../models/quran_ayah_reference.dart';
+import '../models/quran_riwayah.dart';
 
 /// The playback state of the Quran audio player.
 enum QuranAudioPlayerState {

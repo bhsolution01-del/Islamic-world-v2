@@ -62,3 +62,22 @@ String requireQuranString(
     cause: 'expected a string, got ${value.runtimeType}',
   );
 }
+
+
+double? optionalQuranDouble(Map<String, dynamic> json, String field) {
+  final dynamic value = json[field];
+  if (value == null) return null;
+  if (value is double) return value;
+  if (value is int) return value.toDouble();
+  return null;
+}
+
+int? optionalQuranInt(Map<String, dynamic> json, String field) {
+  final dynamic value = json[field];
+  if (value == null) return null;
+  if (value is int) return value;
+  if (value is double && value == value.truncateToDouble()) {
+    return value.toInt();
+  }
+  return null;
+}

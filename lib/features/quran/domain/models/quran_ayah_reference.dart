@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 
+import 'quran_page_key.dart';
 import 'quran_riwayah.dart';
 
 /// A reference to a specific Quranic ayah in a specific riwayah.
@@ -59,14 +60,4 @@ class QuranAyahReference {
   @override
   String toString() =>
       'QuranAyahReference(${riwayah.displayName} $surahNumber:$ayahNumber p.$pageNumber)';
-}
-
-/// Valid Mushaf page numbers (re-exported for convenience).
-abstract final class QuranPageNumbers {
-  static const int first = 1;
-  static const int last = 604;
-
-  static bool isValid(int pageNumber) {
-    return pageNumber >= first && pageNumber <= last;
-  }
 }

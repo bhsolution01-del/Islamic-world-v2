@@ -25,4 +25,7 @@ extension AppThemeContext on BuildContext {
 
   /// Keyboard inset, useful when laying out forms.
   double get keyboardInset => MediaQuery.viewInsetsOf(this).bottom;
+
+  /// Horizontal page padding that scales for larger screens.
+  double get horizontalPadding => MediaQuery.sizeOf(this).width >= 600 ? 24 : 16;
 }

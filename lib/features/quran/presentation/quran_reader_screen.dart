@@ -1,19 +1,20 @@
 import 'package:flutter/material.dart';
+import '../../../core/constants/app_palette.dart';
 
-import '../../../../core/constants/app_spacing.dart';
-import '../../../../core/constants/app_sizes.dart';
-import '../../../../core/extensions/build_context_extensions.dart';
-import '../../../../core/localization/app_localizations.dart';
-import '../../../../core/services/service_locator.dart';
-import '../../../../core/storage/app_storage.dart';
-import '../../../../core/widgets/app_top_bar.dart';
-import '../../../../core/widgets/secondary_button.dart';
-import '../../data/storage/quran_reading_position_storage.dart';
-import '../../domain/models/quran_page_key.dart';
-import '../../domain/models/quran_reading_position.dart';
-import '../../domain/models/quran_riwayah.dart';
-import '../rendering/quran_render_config.dart';
-import '../widgets/quran_svg_page.dart';
+import '../../../core/constants/app_spacing.dart';
+import '../../../core/constants/app_sizes.dart';
+import '../../../core/extensions/build_context_extensions.dart';
+import '../../../core/localization/app_localizations.dart';
+import '../../../core/services/service_locator.dart';
+import '../../../core/storage/app_storage.dart';
+import '../../../core/widgets/app_top_bar.dart';
+import '../../../core/widgets/secondary_button.dart';
+import '../data/storage/quran_reading_position_storage.dart';
+import '../domain/models/quran_page_key.dart';
+import '../domain/models/quran_reading_position.dart';
+import '../domain/models/quran_riwayah.dart';
+import 'rendering/quran_render_config.dart';
+import 'widgets/quran_svg_page.dart';
 
 /// The production Quran Mushaf reader.
 ///

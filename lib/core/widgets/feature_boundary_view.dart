@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../constants/app_palette.dart';
 
 import '../constants/app_radius.dart';
 import '../constants/app_sizes.dart';

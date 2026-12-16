@@ -21,7 +21,7 @@ class QuranException implements Exception {
 /// A page number outside 1..604 was requested.
 @immutable
 class InvalidPageNumberException extends QuranException {
-  const InvalidPageNumberException(this.pageNumber)
+  InvalidPageNumberException(this.pageNumber)
       : super(
           'Invalid page number $pageNumber; '
           'pages run from 1 to 604.',
@@ -42,7 +42,7 @@ class InvalidRiwayahException extends QuranException {
 /// A page SVG file is absent from the dataset.
 @immutable
 class PageSvgMissingException extends QuranException {
-  const PageSvgMissingException({
+  PageSvgMissingException({
     required this.riwayah,
     required this.pageNumber,
     required this.path,
@@ -59,7 +59,7 @@ class PageSvgMissingException extends QuranException {
 /// A page JSON file is absent from the dataset.
 @immutable
 class PageJsonMissingException extends QuranException {
-  const PageJsonMissingException({
+  PageJsonMissingException({
     required this.riwayah,
     required this.pageNumber,
     required this.path,
@@ -76,7 +76,7 @@ class PageJsonMissingException extends QuranException {
 /// A `surah.json` file is absent from the dataset.
 @immutable
 class SurahMetadataMissingException extends QuranException {
-  const SurahMetadataMissingException({
+  SurahMetadataMissingException({
     required this.riwayah,
     required this.path,
   }) : super(
@@ -90,7 +90,7 @@ class SurahMetadataMissingException extends QuranException {
 /// A `markers.json` file is absent from the dataset.
 @immutable
 class MarkersMissingException extends QuranException {
-  const MarkersMissingException({
+  MarkersMissingException({
     required this.riwayah,
     required this.path,
   }) : super(
@@ -104,7 +104,7 @@ class MarkersMissingException extends QuranException {
 /// A file was found but its JSON could not be decoded into the expected shape.
 @immutable
 class MalformedQuranDataException extends QuranException {
-  const MalformedQuranDataException({
+  MalformedQuranDataException({
     required this.what,
     required this.path,
     required this.cause,
@@ -118,6 +118,6 @@ class MalformedQuranDataException extends QuranException {
 /// A data-source implementation that this code does not know how to read from.
 @immutable
 class UnsupportedQuranSourceException extends QuranException {
-  const UnsupportedQuranSourceException(String description)
+  UnsupportedQuranSourceException(String description)
       : super('Unsupported Quran source: $description.');
 }

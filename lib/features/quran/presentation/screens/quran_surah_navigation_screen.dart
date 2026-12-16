@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
+import '../../../../core/constants/app_palette.dart';
 
 import '../../../../core/constants/app_spacing.dart';
 import '../../../../core/constants/app_sizes.dart';
 import '../../../../core/extensions/build_context_extensions.dart';
 import '../../../../core/localization/app_localizations.dart';
 import '../../../../core/widgets/app_top_bar.dart';
-import '../../../quran/domain/models/quran_surah_model.dart';
-import '../../../quran/domain/repositories/quran_repository.dart';
+import '../../data/models/quran_surah_model.dart';
+import '../../domain/repositories/quran_repository.dart';
 
 /// Screen for navigating to a specific Surah.
 ///

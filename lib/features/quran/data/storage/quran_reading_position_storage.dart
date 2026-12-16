@@ -1,7 +1,7 @@
-import '../../core/storage/app_storage.dart';
-import 'quran_reading_position.dart';
-import '../domain/models/quran_page_key.dart';
-import '../domain/models/quran_riwayah.dart';
+import '../../../../core/storage/app_storage.dart';
+import '../../domain/models/quran_page_key.dart';
+import '../../domain/models/quran_reading_position.dart';
+import '../../domain/models/quran_riwayah.dart';
 
 /// Keys used to persist the Quran reading position in [AppStorage].
 abstract final class QuranReadingPositionKeys {

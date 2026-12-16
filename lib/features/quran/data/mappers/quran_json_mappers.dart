@@ -51,8 +51,8 @@ QuranSurahMetadata _decodeSurahMetadata(
     nameTranslation: requireQuranString(json, 'nameTranslation', where, path),
     ayahCount: requireQuranInt(json, 'ayahCount', where, path),
     startPageNumber: requireQuranInt(json, 'pageNumber', where, path),
-    headerPosition: _optionalDouble(json, 'headerPosition'),
-    juzNumber: _optionalInt(json, 'juzNumber'),
+    headerPosition: optionalQuranDouble(json, 'headerPosition'),
+    juzNumber: optionalQuranInt(json, 'juzNumber'),
   );
 }
 

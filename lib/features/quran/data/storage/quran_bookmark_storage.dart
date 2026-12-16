@@ -1,8 +1,9 @@
 import 'dart:convert';
 
-import '../../core/storage/app_storage.dart';
-import 'quran_bookmark.dart';
-import '../domain/models/quran_riwayah.dart';
+import '../../../../core/storage/app_storage.dart';
+import '../../domain/models/quran_ayah_reference.dart';
+import '../../domain/models/quran_bookmark.dart';
+import '../../domain/models/quran_riwayah.dart';
 
 /// Storage for Quran bookmarks using the existing [AppStorage] seam.
 ///
